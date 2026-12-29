@@ -5,4 +5,9 @@ version = "0.1.0"
 edition = "2021"
 description = "Membrane transport dynamics in ternary — diffusion, osmosis, channels, and gradient flow"
 license = "MIT"
+homepage = "https://github.com/SuperInstance/ternary-membrane"
+documentation = "https://docs.rs/ternary-membrane"
+readme = "README.md"
+keywords = ["ternary", "membrane", "mathematics", "rust"]
+categories = ["mathematics", "science"]
 [dependencies]
